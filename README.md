@@ -2,7 +2,7 @@
 
 Graduate Software Engineer • Android & Systems • On-device ML
 
-I am a graduate engineer with **1.2 years of experience** building mobile and desktop software that combines **real-time systems, clean architecture, and on-device intelligence**.
+I am a graduate engineer with **1.5 years of experience** building mobile and desktop software that combines **real-time systems, clean architecture, and on-device intelligence**.
 My focus is on shipping **reliable, high-performance, and scalable applications** with measurable user impact.
 
 ---
